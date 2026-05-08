@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Boostrap</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <style>
+      .card-aero {
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.4);
+        transition: 0.3s ease;
+      }
+      .card-aero {
+        transition:
+          transform 0.3s ease,
+          box-shadow 0.2s ease;
+      }
+
+      .card-aero:hover {
+        transform: translateY(-6px);
+        border: 1px solid rgba(236, 236, 236, 0.5);
+      }
+
+      .backdrop-blur {
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+      }
+    </style>
+
+    <!-- NAVBAR -->
+    <nav
+      class="navbar navbar-expand-lg navbar-white bg-white bg-opacity-25 backdrop-blur"
+    >
+      <div class="container">
+        <a class="navbar-brand" href="#">Federico</a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#menu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#">Inicio</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#">Redes Sociales</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#">Contacto</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- CARDS -->
+    <div class="container my-5">
+      <div class="row g-4">
+        <!-- Card 1 - MacBook Neo -->
+        <div class="col-12 col-md-4">
+          <div class="card card-aero h-100 text-dark shadow-lg">
+            <img
+              src="https://media.gq.com.mx/photos/69a847cb530a0d8dd14f4550/16:9/w_2560%2Cc_limit/Apple-MacBook-Neo-colores.jpg"
+              alt="MacBook Neo"
+              style="height: 180px; object-fit: cover"
+            />
+            <div class="card-body">
+              <h5 class="card-title">MacBook Neo</h5>
+              <p class="card-text">
+                Descubre la nueva MacBook Neo con chip A18 Pro y Apple
+                Intelligence. Potencia, diseño ligero y el mejor precio en una
+                MacBook económica.
+              </p>
+              <a href="#" class="btn btn-dark">Click aquí</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 - Samsung S26 -->
+        <div class="col-12 col-md-4">
+          <div class="card card-aero h-100 text-dark shadow-lg">
+            <img
+              src="https://e01-elmundo.uecdn.es/assets/multimedia/imagenes/2026/02/25/17720557074961.jpg"
+              alt="SamsungS26"
+              style="height: 180px; object-fit: cover"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Samsung S26</h5>
+              <p class="card-text">
+                Samsung presenta los Galaxy S26 con la primera pantalla de
+                privacidad integrada y una apuesta total por la IA
+              </p>
+              <a href="#" class="btn btn-dark">Click aquí</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 - RTX 60 -->
+        <div class="col-12 col-md-4">
+          <div class="card card-aero h-100 text-dark shadow-lg">
+            <img
+              src="https://cdn.mos.cms.futurecdn.net/JQ8pLmTQgNgvv93ZU6JaE4.jpg"
+              alt="RTX 60"
+              style="height: 180px; object-fit: cover"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Nvidia GeForce</h5>
+              <p class="card-text">
+                Nvidia RTX 60 apostará totalmente por el Path Tracing, se espera
+                el doble de rendimiento que en RTX 50
+              </p>
+              <a href="#" class="btn btn-dark">Click aquí</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
